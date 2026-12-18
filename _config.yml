@@ -23,14 +23,14 @@ repository               : "natanwaintrub/natanwaintrub.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
+  avatar           : "profile.jpg"
   name             : "Natan Waintrub"
   pronouns         : # example: "she/her"  
   bio              : "Profesor asistente, Universidad Mayor<br>Investigador adjunto, CEDEUS"
   location         : "Santiago, Chile"
   employer         : "Universidad Mayor"
   uri              : # URL
-  email            : "none@example.org" 
+  email            : "natan.waintrub[at]umayor.cl" 
 
   # Academic websites
   academia         : # URL
