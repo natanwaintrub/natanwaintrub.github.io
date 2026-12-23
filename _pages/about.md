@@ -1,6 +1,6 @@
 ---
 permalink: /
-title: "Academic Pages is a ready-to-fork GitHub Pages template for academic personal websites"
+title: "Natan Waintrub, PhD. Professor at Universidad Mayor & Researcher at CEDEUS"
 author_profile: true
 redirect_from: 
   - /about/
